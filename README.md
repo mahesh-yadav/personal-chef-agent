@@ -4,11 +4,13 @@ A LangGraph-powered AI agent that acts as your personal chef. It helps you find 
 
 ## Project Overview
 
-You are a personal chef. The user will give you a list of ingredients they have left over in their house or provide an image of the leftover ingredients.
+Welcome to your **Personal Chef Agent**! This AI-powered companion is designed to help you make the most of what's already in your kitchen. Whether you have a few loose vegetables or a mysterious assortment of leftovers, this agent takes the guesswork out of meal planning.
 
-Using the `search_recipe` tool, search the web for recipes that can be made with the ingredients they have.
-
-Return recipe suggestions and eventually the recipe instructions to the user, if requested.
+### Key Features:
+- **Ingredient-Based Recipes**: Just list what you have (or upload a photo!), and the chef will find delicious recipes tailored to your available ingredients.
+- **Smart Web Search**: It uses advanced search tools to find the best instructions and culinary inspiration from across the web.
+- **Visual Recognition**: Can't be bothered to type? Simply show the chef an image of your ingredients, and it will handle the rest.
+- **Step-by-Step Guidance**: Get full recipe instructions on demand to help you cook with confidence.
 
 ## Setup
 
